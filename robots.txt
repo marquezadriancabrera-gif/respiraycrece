@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://respiraycrece.com/sitemap.xml
