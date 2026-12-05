@@ -240,10 +240,7 @@
       display: inline-block;
     }
 
-    .chapter--peach .eyebrow,
-    .chapter--sky .eyebrow {
-      color: var(--ink);
-    }
+
 
     .section-heading {
       font-family: var(--font-display);
@@ -844,6 +841,35 @@
       max-width: 420px;
     }
 
+
+    /* Distribución de color de la web original */
+    :root { --white: #ffffff; --deep-dark: #11606a; }
+    body, html { background-color: var(--white); }
+    .site-header { background-color: var(--cotton); }
+    .chapter--white { background-color: var(--white); }
+    .chapter--deep { background-color: var(--aqua); color: #fff; }
+    .eyebrow { color: var(--orange); }
+    .section-heading, .closing-heading, .hero-title { color: var(--aqua); }
+    .chapter--deep .eyebrow { color: var(--sun); }
+    .chapter--deep .section-heading,
+    .chapter--deep .palliative-intro,
+    .chapter--deep .step-num,
+    .chapter--deep .step-body { color: #fff; }
+    .chapter--deep .palliative-rule { background-color: var(--sun); }
+    .pill-btn--dark, .header-cta { background-color: var(--aqua); border-color: var(--aqua); color: #fff; }
+    .pill-btn--dark:hover, .header-cta:hover { background-color: var(--deep-dark); border-color: var(--deep-dark); }
+    .pill-btn--cream { background-color: transparent; color: var(--aqua); border: 2px solid var(--aqua); }
+    .pill-btn--cream:hover { background-color: rgba(22, 120, 132, 0.08); color: var(--aqua); border-color: var(--aqua); }
+    .worry-dot { background-color: var(--orange); }
+    .goal-card { background-color: var(--cotton); border-radius: 24px; padding: 28px; }
+    .goal-card:first-child { background-color: var(--orange); color: #fff; }
+    .goal-card:first-child .goal-icon,
+    .goal-card:first-child .goal-title,
+    .goal-card:first-child .goal-desc { color: #fff; }
+    .service-pill { background-color: var(--white); }
+    .home-visit-note { background-color: var(--orange); color: #fff; }
+    .faq-question { color: var(--aqua); font-weight: 700; }
+
     /* RESPONSIVE */
     @media (max-width: 1180px) {
       .hero-portrait-frame {
@@ -1026,9 +1052,7 @@
   <main class="page-chapters">
 
     <!-- HERO / PORTADA -->
-    <section id="inicio" class="chapter chapter--peach hero">
-      <div class="organic-shape organic-shape--sky" style="width: 260px; height: 220px; top: -60px; left: -70px;" aria-hidden="true"></div>
-      <div class="organic-shape organic-shape--sky" style="width: 210px; height: 190px; bottom: -60px; right: 38%;" aria-hidden="true"></div>
+    <section id="inicio" class="chapter chapter--cream hero">
 
       <div class="chapter-inner hero-grid">
         <div class="hero-content">
@@ -1070,8 +1094,7 @@
     </section>
 
     <!-- LO QUE VIVEN MUCHAS FAMILIAS + LO QUE BUSCAMOS JUNTOS -->
-    <section class="chapter chapter--peach family-goals">
-      <div class="organic-shape organic-shape--sky" style="width: 240px; height: 240px; top: 80px; right: -80px;" aria-hidden="true"></div>
+    <section class="chapter chapter--white family-goals">
 
       <div class="chapter-inner">
         <span class="eyebrow">SYNARA · Pediatra en Toluca</span>
@@ -1138,8 +1161,7 @@
     </section>
 
     <!-- CUIDADOS PALIATIVOS PEDIÁTRICOS -->
-    <section class="chapter chapter--sky palliative">
-      <div class="organic-shape organic-shape--sun" style="width: 280px; height: 220px; bottom: -80px; left: -60px;" aria-hidden="true"></div>
+    <section class="chapter chapter--deep palliative">
 
       <div class="chapter-inner">
         <span class="eyebrow">Cuidados paliativos pediátricos</span>
@@ -1169,7 +1191,7 @@
     </section>
 
     <!-- QUIÉN LA ATIENDE -->
-    <section class="chapter chapter--cream profile">
+    <section class="chapter chapter--white profile">
       <div class="chapter-inner">
         <span class="eyebrow">Quién la atiende</span>
         <h2 class="section-heading reveal-heading">Dra. Leslye Vargas Rubi</h2>
@@ -1199,8 +1221,7 @@
     </section>
 
     <!-- QUÉ ATIENDO -->
-    <section id="que-atiendo" class="chapter chapter--peach services">
-      <div class="organic-shape organic-shape--sky" style="width: 240px; height: 220px; top: -50px; right: -40px;" aria-hidden="true"></div>
+    <section id="que-atiendo" class="chapter chapter--cream services">
 
       <div class="chapter-inner">
         <span class="eyebrow">Qué atiendo</span>
@@ -1222,7 +1243,7 @@
     </section>
 
     <!-- PREGUNTAS FRECUENTES -->
-    <section class="chapter chapter--cream faq">
+    <section class="chapter chapter--white faq">
       <div class="chapter-inner">
         <span class="eyebrow">Preguntas frecuentes</span>
         <h2 class="section-heading reveal-heading">Lo que casi todos preguntan</h2>
@@ -1320,7 +1341,7 @@
     </section>
 
     <!-- DÓNDE CONSULTO -->
-    <section class="chapter chapter--peach location">
+    <section class="chapter chapter--cream location">
       <div class="chapter-inner location-grid">
         <div>
           <span class="eyebrow">Dónde consulto</span>
@@ -1349,7 +1370,7 @@
     </section>
 
     <!-- CIERRE -->
-    <section class="chapter chapter--cream closing">
+    <section class="chapter chapter--white closing">
       <div class="chapter-inner">
         <h2 class="closing-heading reveal-heading">Escríbanos y le decimos<br />el siguiente paso.</h2>
         <div class="closing-cta-wrap">
