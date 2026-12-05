@@ -30,7 +30,7 @@
   <style>
     :root {
       --cotton: #f5f1e7;
-      --peach: #f7b39c;
+      --peach: #fedd72;
       --sky: #65c6d0;
       --sun: #fedd72;
       --orange: #f46f36;
@@ -40,8 +40,8 @@
       --rule-header: rgba(51, 48, 45, 0.13);
       --rule-panel: rgba(51, 48, 45, 0.20);
       --rule-faq: rgba(51, 48, 45, 0.27);
-      --portrait-hero: #e2ded6;
-      --portrait-profile: #e4e0d8;
+      --portrait-hero: #f5f1e7;
+      --portrait-profile: #f5f1e7;
       --radius-panel: 36px;
       --radius-portrait: 26px;
       --radius-pill: 60px;
@@ -209,7 +209,7 @@
       position: absolute;
       pointer-events: none;
       z-index: 1;
-      opacity: 0.42;
+      opacity: 1;
       will-change: transform;
     }
 
@@ -240,6 +240,7 @@
       display: inline-block;
     }
 
+    .chapter--peach .eyebrow,
     .chapter--sky .eyebrow {
       color: var(--ink);
     }
@@ -381,8 +382,15 @@
 
     .logo-meaning-item {
       display: flex;
-      align-items: baseline;
+      align-items: center;
       gap: 10px;
+    }
+
+    .logo-piece {
+      width: 34px;
+      height: 14px;
+      flex-shrink: 0;
+      align-self: center;
     }
 
     .logo-swatch {
@@ -391,6 +399,19 @@
       border-radius: 50%;
       flex-shrink: 0;
       transform: translateY(-1px);
+    }
+
+    .hero-symbol {
+      width: 100%;
+      max-width: 470px;
+      justify-self: end;
+      align-self: center;
+    }
+
+    .hero-symbol svg {
+      width: 100%;
+      height: auto;
+      display: block;
     }
 
     .hero-portrait-frame {
@@ -865,6 +886,11 @@
         height: 540px;
         justify-self: start;
       }
+      .hero-symbol {
+        max-width: 320px;
+        justify-self: start;
+        order: -1;
+      }
       .family-goals,
       .palliative,
       .profile,
@@ -961,6 +987,12 @@
       }
     }
 
+    @media (max-width: 900px) {
+      .organic-shape {
+        display: none;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
@@ -995,7 +1027,7 @@
 
     <!-- HERO / PORTADA -->
     <section id="inicio" class="chapter chapter--peach hero">
-      <div class="organic-shape organic-shape--sun" style="width: 260px; height: 220px; top: -60px; left: -70px;" aria-hidden="true"></div>
+      <div class="organic-shape organic-shape--sky" style="width: 260px; height: 220px; top: -60px; left: -70px;" aria-hidden="true"></div>
       <div class="organic-shape organic-shape--sky" style="width: 210px; height: 190px; bottom: -60px; right: 38%;" aria-hidden="true"></div>
 
       <div class="chapter-inner hero-grid">
@@ -1013,33 +1045,33 @@
           </div>
           <div class="logo-meaning" aria-label="Significado del logo">
             <div class="logo-meaning-item">
-              <span class="logo-swatch" style="background:#F46F36;"></span>
+              <svg class="logo-piece" viewBox="0 0 44 18" aria-hidden="true"><path d="M6 15 L22 3 L38 15" fill="none" stroke="#F46F36" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
               <span><strong>La casa:</strong> el cuidado también llega a su hogar.</span>
             </div>
             <div class="logo-meaning-item">
-              <span class="logo-swatch" style="background:#65C6D0;"></span>
+              <svg class="logo-piece" viewBox="0 0 44 18" aria-hidden="true"><path d="M3 11 C12 3 20 3 22 9 C24 15 32 15 41 7" fill="none" stroke="#65C6D0" stroke-width="5" stroke-linecap="round"/></svg>
               <span><strong>La onda grande:</strong> la respiración tranquila de quien cuida.</span>
             </div>
             <div class="logo-meaning-item">
-              <span class="logo-swatch" style="background:#3D7A25;"></span>
+              <svg class="logo-piece" viewBox="0 0 44 18" aria-hidden="true"><path d="M3 9 C7 3 11 3 14 9 C17 15 21 15 24 9 C27 3 31 3 34 9 C37 15 40 15 41 12" fill="none" stroke="#3D7A25" stroke-width="4" stroke-linecap="round"/></svg>
               <span><strong>La onda chica:</strong> la respiración de su hijo, más rápida, como la de todos los niños.</span>
             </div>
           </div>
         </div>
 
-        <div class="hero-portrait-frame">
-          <img
-            src="fotos/dra-leslye-vargas.jpg"
-            data-img="1"
-            alt="Dra. Leslye Vargas Rubi sonriendo con blazer blanco"
-          />
+        <div class="hero-symbol">
+          <svg viewBox="40 60 432 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Símbolo del logo: una casa con dos respiraciones">
+            <path class="emblem-roof" d="M80 236 L256 92 L432 236" stroke="#F46F36" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+            <path class="emblem-wave-big" d="M96 304 C152 258 200 258 256 304 C312 350 360 350 416 304" stroke="#65C6D0" stroke-width="34" stroke-linecap="round"/>
+            <path class="emblem-wave-small" d="M168 404 C183.4 376 196.6 376 212 404 C227.4 432 240.6 432 256 404 C271.4 376 284.6 376 300 404 C315.4 432 328.6 432 344 404" stroke="#3D7A25" stroke-width="28" stroke-linecap="round"/>
+          </svg>
         </div>
       </div>
     </section>
 
     <!-- LO QUE VIVEN MUCHAS FAMILIAS + LO QUE BUSCAMOS JUNTOS -->
     <section class="chapter chapter--peach family-goals">
-      <div class="organic-shape organic-shape--sun" style="width: 240px; height: 240px; top: 80px; right: -80px;" aria-hidden="true"></div>
+      <div class="organic-shape organic-shape--sky" style="width: 240px; height: 240px; top: 80px; right: -80px;" aria-hidden="true"></div>
 
       <div class="chapter-inner">
         <span class="eyebrow">SYNARA · Pediatra en Toluca</span>
@@ -1107,7 +1139,7 @@
 
     <!-- CUIDADOS PALIATIVOS PEDIÁTRICOS -->
     <section class="chapter chapter--sky palliative">
-      <div class="organic-shape organic-shape--sun" style="width: 280px; height: 220px; bottom: -80px; left: -60px; opacity: 0.32;" aria-hidden="true"></div>
+      <div class="organic-shape organic-shape--sun" style="width: 280px; height: 220px; bottom: -80px; left: -60px;" aria-hidden="true"></div>
 
       <div class="chapter-inner">
         <span class="eyebrow">Cuidados paliativos pediátricos</span>
@@ -1168,7 +1200,7 @@
 
     <!-- QUÉ ATIENDO -->
     <section id="que-atiendo" class="chapter chapter--peach services">
-      <div class="organic-shape organic-shape--orange" style="width: 240px; height: 220px; top: -50px; right: -40px;" aria-hidden="true"></div>
+      <div class="organic-shape organic-shape--sky" style="width: 240px; height: 220px; top: -50px; right: -40px;" aria-hidden="true"></div>
 
       <div class="chapter-inner">
         <span class="eyebrow">Qué atiendo</span>
@@ -1405,8 +1437,8 @@
           { sel: '.emblem-wave-small', dur: 0.5, delay: 0.95 }
         ];
         emblemPaths.forEach(function (cfg) {
-          var el = document.querySelector(cfg.sel);
-          if (!el || typeof el.getTotalLength !== 'function') return;
+          document.querySelectorAll(cfg.sel).forEach(function (el) {
+          if (typeof el.getTotalLength !== 'function') return;
           var len = el.getTotalLength();
           gsap.set(el, { strokeDasharray: len, strokeDashoffset: len });
           gsap.to(el, {
@@ -1414,6 +1446,7 @@
             duration: cfg.dur,
             delay: cfg.delay,
             ease: 'power2.inOut'
+          });
           });
         });
 
@@ -1437,10 +1470,7 @@
         });
 
         /* Hero portrait settles from 104% to 100% */
-        gsap.fromTo('.hero-portrait-frame img',
-          { scale: 1.04 },
-          { scale: 1, duration: 1.2, ease: 'power2.out' }
-        );
+
 
         /* Soft floating organic shapes */
         gsap.to('.organic-shape', {
